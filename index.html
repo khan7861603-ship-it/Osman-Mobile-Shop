@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Usmaan Mobile Shop - Multan, Punjab</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Usmaan Mobile Shop میں موبائل کیپ، چارجر، اڈاپٹر، ہینڈ فری، فلیش اور بلوٹوتھ دستیاب ہیں۔ محل وقوع: Bohar Road, Tate Pur, Multan, Punjab, Pakistan.">
+  <meta name="keywords" content="Usmaan Mobile Shop, Mobile Accessories, Mobile Charger, Headphones, Bluetooth, Multan Mobile Shop, Tate Pur, Punjab">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Usmaan Mobile Shop">
+  <meta name="language" content="en, ur">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Usmaan Mobile Shop - Multan">
+  <meta property="og:description" content="Bohar Road, Tate Pur, Multan, Punjab میں موبائل کیپ، چارجر، اڈاپٹر، ہینڈ فری، فلیش اور بلوٹوتھ دستیاب ہیں۔">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="YOUR_WEBSITE_URL_HERE">
+  <meta property="og:image" content="YOUR_WEBSITE_LOGO_OR_IMAGE_HERE">
+
+  <!-- Styles -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f2f5;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(90deg, #1e90ff, #00bfff);
+      color: white;
+      text-align: center;
+      padding: 25px 10px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+
+    header p {
+      margin: 5px 0 0;
+      font-size: 1em;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      background-color: #ffffff;
+      padding: 10px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    nav button {
+      background-color: #1e90ff;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    nav button:hover {
+      background-color: #00bfff;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .product-card {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 15px;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: contain;
+      border-bottom: 1px solid #ddd;
+      margin-bottom: 10px;
+    }
+
+    .product-card h3 {
+      margin: 10px 0 5px;
+      font-size: 1.1em;
+    }
+
+    .product-card p {
+      margin: 5px 0;
+      color: #555;
+    }
+
+    footer {
+      background-color: #1e90ff;
+      color: white;
+      text-align: center;
+      padding: 15px 10px;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .products {
+        grid-template-columns: 1fr;
+      }
+      nav {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Usmaan Mobile Shop</h1>
+    <p>Bohar Road, Tate Pur, Multan, Punjab, Pakistan</p>
+  </header>
+
+  <!-- Categories Navigation -->
+  <nav>
+    <button onclick="filterProducts('All')">All</button>
+    <button onclick="filterProducts('Mobile')">Mobile</button>
+    <button onclick="filterProducts('Charger')">Charger</button>
+    <button onclick="filterProducts('Adapter')">Adapter</button>
+    <button onclick="filterProducts('Headphones')">Headphones</button>
+    <button onclick="filterProducts('Flash')">Flash</button>
+    <button onclick="filterProducts('Bluetooth')">Bluetooth</button>
+  </nav>
+
+  <!-- Products Section -->
+  <section class="products" id="products">
+    <!-- Example Product Cards -->
+    <div class="product-card" data-category="Mobile">
+      <img src="your-image1.jpg" alt="Mobile">
+      <h3>Mobile Name</h3>
+      <p>Price: PKR 0</p>
+    </div>
+
+    <div class="product-card" data-category="Charger">
+      <img src="your-image2.jpg" alt="Charger">
+      <h3>Charger Name</h3>
+      <p>Price: PKR 0</p>
+    </div>
+
+    <div class="product-card" data-category="Adapter">
+      <img src="your-image3.jpg" alt="Adapter">
+      <h3>Adapter Name</h3>
+      <p>Price: PKR 0</p>
+    </div>
+
+    <div class="product-card" data-category="Headphones">
+      <img src="your-image4.jpg" alt="Headphones">
+      <h3>Headphones Name</h3>
+      <p>Price: PKR 0</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Usmaan Mobile Shop. All Rights Reserved.
+  </footer>
+
+  <script>
+    function filterProducts(category) {
+      const products = document.querySelectorAll('.product-card');
+      products.forEach(product => {
+        if(category === 'All' || product.dataset.category === category) {
+          product.style.display = 'block';
+        } else {
+          product.style.display = 'none';
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>
